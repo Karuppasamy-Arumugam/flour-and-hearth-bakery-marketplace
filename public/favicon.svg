@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#2C1810"/>
+  <!-- Wheat / Pastry Emblem -->
+  <path d="M32 12C28 18 20 22 20 32C20 38.6274 25.3726 44 32 44C38.6274 44 44 38.6274 44 32C44 22 36 18 32 12Z" fill="#C87D38"/>
+  <path d="M32 12C32 24 32 38 32 52" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M25 24C28 26 31 29 32 32" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M39 24C36 26 33 29 32 32" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M24 34C27 36 30 38 32 41" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40 34C37 36 34 38 32 41" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="12" r="3" fill="#D96B43"/>
+</svg>
